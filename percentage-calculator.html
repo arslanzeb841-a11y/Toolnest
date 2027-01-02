@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Free online percentage calculator. Calculate percentages, percentage increases and decreases quickly and easily.">
+  <title>Percentage Calculator - Free Online Tool | ToolNest</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f7fb;
+      color: #202938;
+      margin: 0;
+      padding: 25px 15px;
+    }
+    .container {
+      max-width: 650px;
+      margin: 30px auto;
+      background: white;
+      padding: 25px;
+      border-radius: 14px;
+      box-shadow: 0 4px 20px #00000010;
+    }
+    h1 { color: #155eef; }
+    h2 { font-size: 19px; margin-top: 28px; }
+    input {
+      width: 100%;
+      padding: 12px;
+      margin: 8px 0;
+      box-sizing: border-box;
+      border: 1px solid #ccd3df;
+      border-radius: 7px;
+      font-size: 16px;
+    }
+    button {
+      background: #155eef;
+      color: white;
+      border: 0;
+      padding: 12px 18px;
+      border-radius: 7px;
+      cursor: pointer;
+      font-size: 15px;
+      margin-top: 8px;
+    }
+    .result {
+      background: #eef4ff;
+      padding: 13px;
+      border-radius: 7px;
+      margin-top: 10px;
+      font-weight: bold;
+      overflow-wrap: anywhere;
+    }
+    a { color: #155eef; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <a href="./">← Back to ToolNest</a>
+    <h1>Percentage Calculator</h1>
+    <p>Calculate percentages quickly with this free online calculator.</p>
+
+    <h2>1. What is X% of Y?</h2>
+    <input id="percent" type="number" placeholder="Enter percentage">
+    <input id="number" type="number" placeholder="Enter number">
+    <button onclick="calculate()">Calculate</button>
+    <div class="result" id="result1">Your answer will appear here.</div>
+
+    <h2>2. What percentage is X of Y?</h2>
+    <input id="part" type="number" placeholder="Enter first number">
+    <input id="whole" type="number" placeholder="Enter total number">
+    <button onclick="calculate2()">Calculate</button>
+    <div class="result" id="result2">Your answer will appear here.</div>
+
+    <h2>3. Percentage increase or decrease</h2>
+    <input id="old" type="number" placeholder="Original value">
+    <input id="new" type="number" placeholder="New value">
+    <button onclick="calculate3()">Calculate</button>
+    <div class="result" id="result3">Your answer will appear here.</div>
+
+    <h2>About this calculator</h2>
+    <p>Use ToolNest's free percentage calculator to work out percentages, compare values, and calculate percentage changes. No registration or payment required.</p>
+  </main>
+
+  <script>
+    function get(id) {
+      return Number(document.getElementById(id).value);
+    }
+
+    function calculate() {
+      const p = get("percent"), n = get("number");
+      if (!document.getElementById("percent").value ||
+          !document.getElementById("number").value) {
+        document.getElementById("result1").textContent = "Please enter both values.";
+        return;
+      }
+      document.getElementById("result1").textContent =
+        p + "% of " + n + " = " + (p * n / 100);
+    }
+
+    function calculate2() {
+      const p = get("part"), w = get("whole");
+      if (!document.getElementById("part").value ||
+          !document.getElementById("whole").value || w === 0) {
+        document.getElementById("result2").textContent = "Enter valid values. Total cannot be zero.";
+        return;
+      }
+      document.getElementById("result2").textContent =
+        (p / w * 100).toFixed(2) + "%";
+    }
+
+    function calculate3() {
+      const o = get("old"), n = get("new");
+      if (!document.getElementById("old").value ||
+          !document.getElementById("new").value || o === 0) {
+        document.getElementById("result3").textContent = "Enter valid values. Original value cannot be zero.";
+        return;
+      }
+      const change = (n - o) / Math.abs(o) * 100;
+      document.getElementById("result3").textContent =
+        Math.abs(change).toFixed(2) + "% " +
+        (change > 0 ? "increase" : change < 0 ? "decrease" : "change");
+    }
+  </script>
+</body>
+</html>
