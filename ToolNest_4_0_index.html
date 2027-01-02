@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google-site-verification" content="jfP8Wd6AiHR9NavuTvYq0xnJjzMY5hTS5nybfeFwqYI">
+<meta name="description" content="Free online calculators, image tools, text utilities and generators. Fast, simple and free to use.">
+<meta name="theme-color" content="#173b82">
+<title>ToolNest — Free Online Tools</title>
+<style>
+:root{--blue:#2454d6;--navy:#142b59;--ink:#182338;--muted:#64748b;--line:#e3e9f2;--bg:#f6f8fc;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.nav{height:68px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-size:1.5rem;font-weight:850;letter-spacing:-.7px;color:var(--navy)}.brand span{color:var(--blue)}.navlinks{display:flex;gap:20px;color:#475569;font-weight:650}
+.hero{padding:58px 0 44px;background:linear-gradient(130deg,#102650,#2454d6);color:white}.eyebrow{font-size:.78rem;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;opacity:.85}h1{font-size:clamp(2.2rem,6vw,4rem);line-height:1.08;letter-spacing:-1.8px;margin:12px 0}.hero p{max-width:660px;color:#e2eaff;font-size:1.08rem}.search{display:flex;max-width:590px;margin-top:24px;background:white;border-radius:12px;padding:6px;gap:6px}.search input{flex:1;min-width:0;border:0;outline:0;padding:12px;font:inherit;color:var(--ink)}button,.btn{font:inherit;font-weight:750;cursor:pointer}.search button,.primary{background:var(--blue);color:white;border:0;border-radius:9px;padding:12px 18px}
+main{padding:38px 0 64px}.head{display:flex;align-items:end;justify-content:space-between;margin-bottom:18px}h2{font-size:1.65rem;letter-spacing:-.5px;margin:0}.sub{margin:4px 0 0;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.tool{background:#fff;border:1px solid var(--line);border-radius:15px;padding:19px;transition:transform .15s,box-shadow .15s}.tool:hover{transform:translateY(-2px);box-shadow:0 12px 30px #132b5914;border-color:#c8d5f6}.emoji{font-size:1.55rem}.tool h3{margin:9px 0 3px;font-size:1.08rem}.tool p{margin:0;color:var(--muted);font-size:.92rem;min-height:44px}.open{display:inline-block;margin-top:13px;color:var(--blue);font-weight:800}.tool[hidden]{display:none}.notice{margin-top:28px;background:#eef4ff;border:1px solid #d9e5ff;padding:18px;border-radius:13px;color:#31466f}
+footer{background:#10264f;color:#dbe6ff;padding:28px 0}footer .brand{color:white}footer p{margin:8px 0 0;color:#c1d0ed}
+.backdrop{position:fixed;inset:0;background:#08152dcc;display:none;align-items:center;justify-content:center;padding:16px;z-index:20}.backdrop.show{display:flex}.modal{width:min(540px,100%);max-height:92vh;overflow:auto;background:white;border-radius:20px;padding:24px;box-shadow:0 24px 70px #0004}.modalhead{display:flex;justify-content:space-between;align-items:center;gap:12px}.modal h2{font-size:1.5rem}.close{border:0;background:#f1f5f9;border-radius:10px;width:42px;height:42px;font-size:1.35rem}.field{width:100%;padding:14px;border:1px solid #cbd5e1;border-radius:11px;font:inherit;font-size:1.05rem;outline:none}.field:focus{border-color:var(--blue);box-shadow:0 0 0 3px #2454d61c}label{display:block;font-weight:750;margin:16px 0 7px}.actions{display:flex;gap:10px;margin-top:16px}.secondary{background:#fff;border:1px solid var(--line);border-radius:9px;padding:12px 18px}.result{display:none;margin-top:17px;padding:16px;border-radius:12px;background:#eff6ff;border:1px solid #d7e7ff}.result.show{display:block}.result strong{display:block;color:var(--blue);font-size:1.7rem}.error{display:none;color:#b42318;font-weight:700;margin-top:12px}.error.show{display:block}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding:44px 0 34px}}@media(max-width:520px){.grid{grid-template-columns:1fr}.navlinks{gap:12px;font-size:.9rem}.nav{height:60px}.tool p{min-height:0}.modal{padding:19px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="./">Tool<span>Nest</span></a><nav class="navlinks"><a href="#tools">All tools</a><a href="#about">About</a><a href="mailto:toolnesthq2027@gmail.com">Contact</a></nav></div></header>
+<section class="hero"><div class="wrap"><div class="eyebrow">Simple tools for everyday tasks</div><h1>Get things done.<br>Without the hassle.</h1><p>Handy calculators, text helpers, converters and generators — free to use, quick to load and designed for your phone.</p><div class="search"><input id="toolSearch" type="search" placeholder="Search tools..." aria-label="Search tools"><button id="clearSearch" type="button">Clear</button></div></div></section>
+<main class="wrap" id="tools"><div class="head"><div><h2>Explore free tools</h2><p class="sub" id="countText">25 useful tools</p></div></div>
+<div class="grid" id="toolGrid">
+<article class="tool" data-name="discount calculator"><div class="emoji">🏷️</div><h3>Discount Calculator</h3><p>Calculate savings and final sale price.</p><button class="open" id="openDiscount" type="button">Open tool →</button></article>
+<article class="tool" data-name="percentage calculator"><div class="emoji">％</div><h3>Percentage Calculator</h3><p>Find percentages, increases and decreases.</p><a class="open" href="percentage-calculator.html">Open tool →</a></article>
+<article class="tool" data-name="bmi calculator"><div class="emoji">⚖️</div><h3>BMI Calculator</h3><p>Calculate body mass index.</p><a class="open" href="bmi-calculator.html">Open tool →</a></article>
+<article class="tool" data-name="case converter"><div class="emoji">Aa</div><h3>Case Converter</h3><p>Change text to upper, lower or title case.</p><a class="open" href="case-converter.html">Open tool →</a></article>
+<article class="tool" data-name="color palette generator"><div class="emoji">🎨</div><h3>Color Palette Generator</h3><p>Generate a palette for your next project.</p><a class="open" href="color-palette-generator.html">Open tool →</a></article>
+<article class="tool" data-name="compound interest calculator"><div class="emoji">📈</div><h3>Compound Interest Calculator</h3><p>Estimate growth with compound interest.</p><a class="open" href="compound-interest-calculator.html">Open tool →</a></article>
+<article class="tool" data-name="duplicate line remover"><div class="emoji">☷</div><h3>Duplicate Line Remover</h3><p>Remove repeated lines from text.</p><a class="open" href="duplicate-line-remover.html">Open tool →</a></article>
+<article class="tool" data-name="image compressor"><div class="emoji">🗜️</div><h3>Image Compressor</h3><p>Reduce image file size in your browser.</p><a class="open" href="image-compressor.html">Open tool →</a></article>
+<article class="tool" data-name="image converter"><div class="emoji">🖼️</div><h3>Image Converter</h3><p>Convert supported image formats.</p><a class="open" href="image-converter.html">Open tool →</a></article>
+<article class="tool" data-name="image dimensions"><div class="emoji">📐</div><h3>Image Dimensions</h3><p>Check an image's width and height.</p><a class="open" href="image-dimensions.html">Open tool →</a></article>
+<article class="tool" data-name="image resizer"><div class="emoji">↔️</div><h3>Image Resizer</h3><p>Resize images to your preferred dimensions.</p><a class="open" href="image-resizer.html">Open tool →</a></article>
+<article class="tool" data-name="image to data url"><div class="emoji">🔗</div><h3>Image to Data URL</h3><p>Convert an image into a data URL.</p><a class="open" href="image-to-data-url.html">Open tool →</a></article>
+<article class="tool" data-name="loan calculator"><div class="emoji">💳</div><h3>Loan Calculator</h3><p>Estimate monthly loan repayments.</p><a class="open" href="loan-calculator.html">Open tool →</a></article>
+<article class="tool" data-name="password generator"><div class="emoji">🔐</div><h3>Password Generator</h3><p>Create a strong random password.</p><a class="open" href="password-generator.html">Open tool →</a></article>
+<article class="tool" data-name="profit margin calculator"><div class="emoji">💹</div><h3>Profit Margin Calculator</h3><p>Calculate profit and profit margin.</p><a class="open" href="profit-margin-calculator.html">Open tool →</a></article>
+<article class="tool" data-name="random number generator"><div class="emoji">🎲</div><h3>Random Number Generator</h3><p>Generate random numbers within a range.</p><a class="open" href="random-number-generator.html">Open tool →</a></article>
+<article class="tool" data-name="salary calculator"><div class="emoji">💵</div><h3>Salary Calculator</h3><p>Calculate pay from working hours.</p><a class="open" href="salary-calculator.html">Open tool →</a></article>
+<article class="tool" data-name="savings goal calculator"><div class="emoji">🐖</div><h3>Savings Goal Calculator</h3><p>Plan how much to save toward a goal.</p><a class="open" href="savings-goal-calculator.html">Open tool →</a></article>
+<article class="tool" data-name="text reverser"><div class="emoji">🔄</div><h3>Text Reverser</h3><p>Reverse letters in your text.</p><a class="open" href="text-reverser.html">Open tool →</a></article>
+<article class="tool" data-name="tip calculator"><div class="emoji">🧾</div><h3>Tip Calculator</h3><p>Calculate a tip and split a bill.</p><a class="open" href="tip-calculator.html">Open tool →</a></article>
+<article class="tool" data-name="username generator"><div class="emoji">👤</div><h3>Username Generator</h3><p>Generate username ideas.</p><a class="open" href="username-generator.html">Open tool →</a></article>
+<article class="tool" data-name="uuid generator"><div class="emoji">🆔</div><h3>UUID Generator</h3><p>Create a unique identifier.</p><a class="open" href="uuid-generator.html">Open tool →</a></article>
+<article class="tool" data-name="vat calculator"><div class="emoji">🧮</div><h3>VAT Calculator</h3><p>Add or remove VAT from a price.</p><a class="open" href="vat-calculator.html">Open tool →</a></article>
+<article class="tool" data-name="whitespace cleaner"><div class="emoji">🧹</div><h3>Whitespace Cleaner</h3><p>Clean extra spaces and blank lines.</p><a class="open" href="whitespace-cleaner.html">Open tool →</a></article>
+<article class="tool" data-name="word counter"><div class="emoji">📝</div><h3>Word Counter</h3><p>Count words, characters and reading time.</p><a class="open" href="word-counter.html">Open tool →</a></article>
+</div>
+<div class="notice" id="about"><strong>Fast and straightforward.</strong><br>ToolNest tools are designed to work in your browser. No account is required. We aim to keep everyday tasks simple and accessible.</div>
+</main>
+<footer><div class="wrap"><a class="brand" href="./">Tool<span>Nest</span></a><p>Free online tools for everyday life. · <a href="mailto:toolnesthq2027@gmail.com">Contact us</a></p><p>© <span id="year"></span> ToolNest. All rights reserved.</p></div></footer>
+<div class="backdrop" id="discountBackdrop" role="dialog" aria-modal="true" aria-labelledby="discountTitle"><section class="modal"><div class="modalhead"><h2 id="discountTitle">Discount Calculator</h2><button class="close" id="closeDiscount" aria-label="Close" type="button">×</button></div>
+<label for="originalPrice">Original price</label><input class="field" id="originalPrice" type="text" inputmode="decimal" placeholder="e.g. 1500">
+<label for="discountPercent">Discount percentage (%)</label><input class="field" id="discountPercent" type="text" inputmode="decimal" placeholder="e.g. 20">
+<div class="actions"><button class="primary" id="calculateDiscount" type="button">Calculate discount</button><button class="secondary" id="resetDiscount" type="button">Reset</button></div>
+<div class="error" id="discountError" role="alert"></div><div class="result" id="discountResult" aria-live="polite"><div>You save</div><strong id="savingAmount"></strong><div style="margin-top:10px">Final sale price</div><strong id="salePrice"></strong></div>
+</section></div>
+<script>
+"use strict";
+(function(){
+ const $=id=>document.getElementById(id);
+ const parseAmount=value=>{
+   const cleaned=String(value).trim().replace(/,/g,"").replace(/\s/g,"");
+   if(cleaned==="") return NaN;
+   return Number(cleaned);
+ };
+ const money=value=>new Intl.NumberFormat(undefined,{minimumFractionDigits:2,maximumFractionDigits:2}).format(value);
+ const backdrop=$("discountBackdrop");
+ function open(){backdrop.classList.add("show");$("originalPrice").focus();}
+ function close(){backdrop.classList.remove("show");}
+ function calculate(){
+   const price=parseAmount($("originalPrice").value);
+   const percent=parseAmount($("discountPercent").value);
+   const error=$("discountError"),result=$("discountResult");
+   error.classList.remove("show");result.classList.remove("show");
+   if(!Number.isFinite(price)||!Number.isFinite(percent)){error.textContent="Please enter valid numbers in both fields.";error.classList.add("show");return;}
+   if(price<0){error.textContent="Original price cannot be negative.";error.classList.add("show");return;}
+   if(percent<0||percent>100){error.textContent="Discount must be between 0 and 100.";error.classList.add("show");return;}
+   const saving=price*(percent/100);
+   const finalPrice=price-saving;
+   if(!Number.isFinite(saving)||!Number.isFinite(finalPrice)){error.textContent="These values are too large to calculate.";error.classList.add("show");return;}
+   $("savingAmount").textContent=money(saving);
+   $("salePrice").textContent=money(finalPrice);
+   result.classList.add("show");
+ }
+ $("openDiscount").addEventListener("click",open);
+ $("closeDiscount").addEventListener("click",close);
+ $("calculateDiscount").addEventListener("click",calculate);
+ $("resetDiscount").addEventListener("click",()=>{$("originalPrice").value="";$("discountPercent").value="";$("discountError").classList.remove("show");$("discountResult").classList.remove("show");$("originalPrice").focus();});
+ backdrop.addEventListener("click",e=>{if(e.target===backdrop)close();});
+ document.addEventListener("keydown",e=>{if(e.key==="Escape")close();if(e.key==="Enter"&&backdrop.classList.contains("show"))calculate();});
+ const cards=[...document.querySelectorAll(".tool")],search=$("toolSearch");
+ function filter(){const q=search.value.trim().toLowerCase();let visible=0;cards.forEach(card=>{const show=card.dataset.name.includes(q);card.hidden=!show;if(show)visible++;});$("countText").textContent=q?visible+" matching tools":"25 useful tools";}
+ search.addEventListener("input",filter);$("clearSearch").addEventListener("click",()=>{search.value="";filter();search.focus();});
+ $("year").textContent=new Date().getFullYear();
+})();
+</script>
+</body></html>
