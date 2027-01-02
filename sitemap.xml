@@ -1,24 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <url>
-    <loc>https://arslanzeb841-a11y.github.io/Toolnest/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-
-  <url>
-    <loc>https://arslanzeb841-a11y.github.io/Toolnest/percentage-calculator.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://arslanzeb841-a11y.github.io/Toolnest/image-compressor.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
+  <url><loc>https://arslanzeb841-a11y.github.io/Toolnest/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://arslanzeb841-a11y.github.io/Toolnest/bmi-calculator.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://arslanzeb841-a11y.github.io/Toolnest/case-converter.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://arslanzeb841-a11y.github.io/Toolnest/color-palette-generator.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://arslanzeb841-a11y.github.io/Toolnest/compound-interest-calculator.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://arslanzeb841-a11y.github.io/Toolnest/discount-calculator.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://arslanzeb841-a11y.github.io/Toolnest/duplicate-line-remover.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://arslanzeb841-a11y.github.io/Toolnest/image-compressor.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://arslanzeb841-a11y.github.io/Toolnest/image-converter.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://arslanzeb841-a11y.github.io/Toolnest/image-dimensions.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://arslanzeb841-a11y.github.io/Toolnest/image-resizer.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://arslanzeb841-a11y.github.io/Toolnest/image-to-data-url.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://arslanzeb841-a11y.github.io/Toolnest/loan-calculator.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://arslanzeb841-a11y.github.io/Toolnest/password-generator.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://arslanzeb841-a11y.github.io/Toolnest/percentage-calculator.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://arslanzeb841-a11y.github.io/Toolnest/profit-margin-calculator.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://arslanzeb841-a11y.github.io/Toolnest/random-number-generator.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://arslanzeb841-a11y.github.io/Toolnest/salary-calculator.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://arslanzeb841-a11y.github.io/Toolnest/savings-goal-calculator.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://arslanzeb841-a11y.github.io/Toolnest/text-reverser.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://arslanzeb841-a11y.github.io/Toolnest/tip-calculator.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://arslanzeb841-a11y.github.io/Toolnest/username-generator.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://arslanzeb841-a11y.github.io/Toolnest/uuid-generator.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://arslanzeb841-a11y.github.io/Toolnest/vat-calculator.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://arslanzeb841-a11y.github.io/Toolnest/whitespace-cleaner.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://arslanzeb841-a11y.github.io/Toolnest/word-counter.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>
-
-
