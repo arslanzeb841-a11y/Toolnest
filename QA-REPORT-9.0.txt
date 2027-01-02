@@ -1,0 +1,34 @@
+TOOLNEST 9.0 — QA REPORT
+Generated: 2027-01-02
+
+RELEASE CONTENTS
+- 92 tool pages listed on the homepage.
+- 68 new tool pages added.
+- Existing tool pages retained from the ToolNest 8.0 baseline.
+- Shared browser-side engine and responsive styles for new tools.
+- Homepage search and category filters.
+- Sitemap and robots.txt regenerated for the release.
+- Google Analytics measurement ID retained: G-Q0E36221PB.
+- Google Search Console verification meta tag retained on homepage.
+- Privacy Policy updated to disclose current Google Analytics use.
+
+AUTOMATED CHECKS
+- 68/68 new tool logic cases passed in an automated JavaScript test harness.
+- Image crop, rotate and flip paths exercised with mocked Image/Canvas APIs.
+- Countdown start/pause/reset path exercised with a controlled timer.
+- 97 HTML pages checked for titles and viewport metadata.
+- 190 inline JavaScript blocks passed Node syntax checks.
+- 92 homepage tool cards checked for unique links.
+- 97 sitemap URLs checked against files in the release.
+- 0 broken internal links found in the HTML pages.
+- ZIP archive integrity check passed.
+
+TEST LIMITATIONS
+- The automated functional harness simulates browser DOM and selected browser APIs. It is not a substitute for testing on real Android/iOS devices and desktop browsers.
+- Live GitHub Pages deployment, Google Analytics event delivery, Search Console indexing, accessibility audits with assistive technology, and real-device image handling have not been verified from this build environment.
+- Existing 8.0 tool implementations were retained; this release's automated functional suite focused on the 68 new tool implementations.
+
+DEPLOYMENT SAFETY
+- This archive is a full site-root replacement package. Upload all files from the ZIP root to the repository root, preserving filenames.
+- Do not upload the ZIP itself as the website.
+- Keep the existing repository backup until the new deployment has been tested on the live URL.

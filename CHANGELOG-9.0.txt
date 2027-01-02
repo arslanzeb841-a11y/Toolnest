@@ -1,0 +1,10 @@
+ToolNest 9.0 — Full Tool Library Upgrade
+
+- Expanded the directory to 92 tools (68 additions).
+- Added new text, image, finance, developer, security, math, utility and creator tools.
+- Added shared responsive UI for new tool pages.
+- Rebuilt homepage with live search, category filters, tool count, FAQ and trust information.
+- Regenerated sitemap.xml and robots.txt.
+- Preserved existing pages, Analytics ID and Search Console verification.
+- Updated Privacy Policy to accurately disclose current Google Analytics usage.
+- Excluded live third-party-dependent features that cannot be delivered reliably without APIs.
